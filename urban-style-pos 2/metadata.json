@@ -1,0 +1,6 @@
+{
+  "name": "Urban Style POS",
+  "description": "Sistema de punto de venta, gestión de inventario y explorador de archivos .txt para la tienda de ropa Urban Style.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,4 @@
+Playera basica - Talla: M - Color: Negro - Precio: $180 - Stock: 10
+Pantalon de mezclilla - Talla: 28 - Color: Azul - Precio: $450 - Stock: 3
+Sudadera - Talla: L - Color: Gris - Precio: $380 - Stock: 8
+Vestido casual - Talla: M - Color: Rojo - Precio: $520 - Stock: 7
